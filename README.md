@@ -29,7 +29,7 @@
 | 21 | 唐纳德·杰·格劳特《西方音乐史》 | 已蒸馏 8 张 | `books/p021-xi-fang-yin-yue-shi/` |
 | 22 | 埃利奥特·艾斯纳《教育的想象》 | 已蒸馏 9 张 | `books/p022-jiao-yu-de-xiang-xiang/` |
 | 23 | 埃利奥特·艾斯纳《艺术与心智的创造》 | 已蒸馏 8 张 | `books/p023-yi-shu-yu-xin-zhi-de-chuang/` |
-| 24 | 埃利奥特·艾斯纳《艺术的视觉教育》 | 待蒸馏 | `books/p024-yi-shu-de-shi-jue-jiao-yu/` |
+| 24 | 埃利奥特·艾斯纳《艺术的视觉教育》 | 已蒸馏 9 张 | `books/p024-yi-shu-de-shi-jue-jiao-yu/` |
 | 25 | 埃德蒙·博克《论崇高与美两种观念的根源》 | 待蒸馏 | `books/p025-lun-chong-gao-yu-mei-liang/` |
 | 26 | 大卫·休谟《论趣味的标准》 | 待蒸馏 | `books/p026-lun-qu-wei-de-biao-zhun/` |
 | 27 | 大西克礼《幽玄·物哀·寂》 | 待蒸馏 | `books/p027-you-xuan-wu-ai-ji/` |
