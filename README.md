@@ -24,7 +24,7 @@
 | 16 | 叶朗《美在意象》 | 已蒸馏 8 张 | `books/p016-mei-zai-yi-xiang/` |
 | 17 | 叶朗《美学原理》 | 已蒸馏 8 张 | `books/p017-mei-xue-yuan-li/` |
 | 18 | 哈尔·福斯特《现代主义的回归》 | 已蒸馏 8 张 | `books/p018-xian-dai-zhu-yi-de-hui-gui/` |
-| 19 | 哈罗德·布鲁姆《西方正典》 | 待蒸馏 | `books/p019-xi-fang-zheng-dian/` |
+| 19 | 哈罗德·布鲁姆《西方正典》 | 已蒸馏 8 张 | `books/p019-xi-fang-zheng-dian/` |
 | 20 | 唐·诺曼《设计心理学》 | 待蒸馏 | `books/p020-she-ji-xin-li-xue/` |
 | 21 | 唐纳德·杰·格劳特《西方音乐史》 | 待蒸馏 | `books/p021-xi-fang-yin-yue-shi/` |
 | 22 | 埃利奥特·艾斯纳《教育的想象》 | 待蒸馏 | `books/p022-jiao-yu-de-xiang-xiang/` |
