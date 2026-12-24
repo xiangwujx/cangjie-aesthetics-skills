@@ -97,7 +97,7 @@
 | 89 | 罗宾·乔治·科林伍德《艺术原理》 | 已蒸馏 10 张 | `books/p089-yi-shu-yuan-li/` |
 | 90 | 罗莎琳·克劳斯《前卫的原创性》 | 已蒸馏 10 张 | `books/p090-qian-wei-de-yuan-chuang-xing/` |
 | 91 | 艾伦·卡尔松《自然与景观的美学》 | 已蒸馏 10 张 | `books/p091-zi-ran-yu-jing-guan-de-mei/` |
-| 92 | 艾伦·狄波顿等《艺术的慰藉》 | 待蒸馏 | `books/p092-yi-shu-de-wei-jie/` |
+| 92 | 艾伦·狄波顿等《艺术的慰藉》 | 已蒸馏 10 张 | `books/p092-yi-shu-de-wei-jie/` |
 | 93 | 苏珊·朗格《情感与形式》 | 待蒸馏 | `books/p093-qing-gan-yu-xing-shi/` |
 | 94 | 苏珊·桑塔格《反对阐释》 | 待蒸馏 | `books/p094-fan-dui-chan-shi/` |
 | 95 | 苏珊·马格萨门等《艺术改造大脑》 | 待蒸馏 | `books/p095-yi-shu-gai-zao-da-nao/` |
