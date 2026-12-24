@@ -1,0 +1,970 @@
+[
+ {
+  "idx": "p001",
+  "dir": "p001-feng-zi-hua-chuan",
+  "label": "世阿弥《风姿花传》",
+  "author": "世阿弥",
+  "title": "风姿花传",
+  "src": "世阿弥《风姿花传》WY.md"
+ },
+ {
+  "idx": "p002",
+  "dir": "p002-qing-se-lun",
+  "label": "乔治·巴塔耶《情色论》",
+  "author": "乔治·巴塔耶",
+  "title": "情色论",
+  "src": "乔治·巴塔耶《情色论》Y.md"
+ },
+ {
+  "idx": "p003",
+  "dir": "p003-mei-gan",
+  "label": "乔治·桑塔耶纳《美感》",
+  "author": "乔治·桑塔耶纳",
+  "title": "美感",
+  "src": "乔治·桑塔耶纳《美感》Y.md"
+ },
+ {
+  "idx": "p004",
+  "dir": "p004-yi-shu-yu-shen-mei",
+  "label": "乔治·迪基《艺术与审美》",
+  "author": "乔治·迪基",
+  "title": "艺术与审美",
+  "src": "乔治·迪基《艺术与审美》Y.md"
+ },
+ {
+  "idx": "p005",
+  "dir": "p005-shi-xue",
+  "label": "亚里士多德《诗学》",
+  "author": "亚里士多德",
+  "title": "诗学",
+  "src": "亚里士多德《诗学》Y.md"
+ },
+ {
+  "idx": "p006",
+  "dir": "p006-pan-duan-li-pi-pan",
+  "label": "伊曼努尔·康德《判断力批判》",
+  "author": "伊曼努尔·康德",
+  "title": "判断力批判",
+  "src": "伊曼努尔·康德《判断力批判》LY.md"
+ },
+ {
+  "idx": "p007",
+  "dir": "p007-yi-shu",
+  "label": "克莱夫·贝尔《艺术》",
+  "author": "克莱夫·贝尔",
+  "title": "艺术",
+  "src": "克莱夫·贝尔《艺术》Y.md"
+ },
+ {
+  "idx": "p008",
+  "dir": "p008-xian-dai-zhu-yi-hui-hua",
+  "label": "克莱门特·格林伯格《现代主义绘画》",
+  "author": "克莱门特·格林伯格",
+  "title": "现代主义绘画",
+  "src": "克莱门特·格林伯格《现代主义绘画》LY.md"
+ },
+ {
+  "idx": "p009",
+  "dir": "p009-cha-zhi-shu",
+  "label": "冈仓天心《茶之书》",
+  "author": "冈仓天心",
+  "title": "茶之书",
+  "src": "冈仓天心《茶之书》WY.md"
+ },
+ {
+  "idx": "p010",
+  "dir": "p010-yi-shu-zhi-liao",
+  "label": "凯茜·马尔奇奥迪《艺术治疗》",
+  "author": "凯茜·马尔奇奥迪",
+  "title": "艺术治疗",
+  "src": "凯茜·马尔奇奥迪《艺术治疗》.md"
+ },
+ {
+  "idx": "p011",
+  "dir": "p011-yi-shu-lun",
+  "label": "列夫·尼古拉耶维奇·托尔斯泰《艺术论》",
+  "author": "列夫·尼古拉耶维奇·托尔斯泰",
+  "title": "艺术论",
+  "src": "列夫·尼古拉耶维奇·托尔斯泰《艺术论》Y.md"
+ },
+ {
+  "idx": "p012",
+  "dir": "p012-wen-xin-diao-long",
+  "label": "刘勰《文心雕龙》",
+  "author": "刘勰",
+  "title": "文心雕龙",
+  "src": "刘勰《文心雕龙》@.md"
+ },
+ {
+  "idx": "p013",
+  "dir": "p013-zou-xiang-xin-jian-zhu",
+  "label": "勒·柯布西耶《走向新建筑》",
+  "author": "勒·柯布西耶",
+  "title": "走向新建筑",
+  "src": "勒·柯布西耶《走向新建筑》.md"
+ },
+ {
+  "idx": "p014",
+  "dir": "p014-chou-de-mei-xue",
+  "label": "卡尔·罗森克兰兹《丑的美学》",
+  "author": "卡尔·罗森克兰兹",
+  "title": "丑的美学",
+  "src": "卡尔·罗森克兰兹《丑的美学》Y.md"
+ },
+ {
+  "idx": "p015",
+  "dir": "p015-mei-xue-dao-lun",
+  "label": "古斯塔夫·西奥多·费希纳《美学导论》",
+  "author": "古斯塔夫·西奥多·费希纳",
+  "title": "美学导论",
+  "src": "古斯塔夫·西奥多·费希纳《美学导论》Y.md"
+ },
+ {
+  "idx": "p016",
+  "dir": "p016-mei-zai-yi-xiang",
+  "label": "叶朗《美在意象》",
+  "author": "叶朗",
+  "title": "美在意象",
+  "src": "叶朗《美在意象》Y.md"
+ },
+ {
+  "idx": "p017",
+  "dir": "p017-mei-xue-yuan-li",
+  "label": "叶朗《美学原理》",
+  "author": "叶朗",
+  "title": "美学原理",
+  "src": "叶朗《美学原理》.md"
+ },
+ {
+  "idx": "p018",
+  "dir": "p018-xian-dai-zhu-yi-de-hui-gui",
+  "label": "哈尔·福斯特《现代主义的回归》",
+  "author": "哈尔·福斯特",
+  "title": "现代主义的回归",
+  "src": "哈尔·福斯特《现代主义的回归》LY.md"
+ },
+ {
+  "idx": "p019",
+  "dir": "p019-xi-fang-zheng-dian",
+  "label": "哈罗德·布鲁姆《西方正典》",
+  "author": "哈罗德·布鲁姆",
+  "title": "西方正典",
+  "src": "哈罗德·布鲁姆《西方正典》LY.md"
+ },
+ {
+  "idx": "p020",
+  "dir": "p020-she-ji-xin-li-xue",
+  "label": "唐·诺曼《设计心理学》",
+  "author": "唐·诺曼",
+  "title": "设计心理学",
+  "src": "唐·诺曼《设计心理学》.md"
+ },
+ {
+  "idx": "p021",
+  "dir": "p021-xi-fang-yin-yue-shi",
+  "label": "唐纳德·杰·格劳特《西方音乐史》",
+  "author": "唐纳德·杰·格劳特",
+  "title": "西方音乐史",
+  "src": "唐纳德·杰·格劳特《西方音乐史》.md"
+ },
+ {
+  "idx": "p022",
+  "dir": "p022-jiao-yu-de-xiang-xiang",
+  "label": "埃利奥特·艾斯纳《教育的想象》",
+  "author": "埃利奥特·艾斯纳",
+  "title": "教育的想象",
+  "src": "埃利奥特·艾斯纳《教育的想象》Y.md"
+ },
+ {
+  "idx": "p023",
+  "dir": "p023-yi-shu-yu-xin-zhi-de-chuang",
+  "label": "埃利奥特·艾斯纳《艺术与心智的创造》",
+  "author": "埃利奥特·艾斯纳",
+  "title": "艺术与心智的创造",
+  "src": "埃利奥特·艾斯纳《艺术与心智的创造》.md"
+ },
+ {
+  "idx": "p024",
+  "dir": "p024-yi-shu-de-shi-jue-jiao-yu",
+  "label": "埃利奥特·艾斯纳《艺术的视觉教育》",
+  "author": "埃利奥特·艾斯纳",
+  "title": "艺术的视觉教育",
+  "src": "埃利奥特·艾斯纳《艺术的视觉教育》Y.md"
+ },
+ {
+  "idx": "p025",
+  "dir": "p025-lun-chong-gao-yu-mei-liang",
+  "label": "埃德蒙·博克《论崇高与美两种观念的根源》",
+  "author": "埃德蒙·博克",
+  "title": "论崇高与美两种观念的根源",
+  "src": "埃德蒙·博克《论崇高与美两种观念的根源》Y.md"
+ },
+ {
+  "idx": "p026",
+  "dir": "p026-lun-qu-wei-de-biao-zhun",
+  "label": "大卫·休谟《论趣味的标准》",
+  "author": "大卫·休谟",
+  "title": "论趣味的标准",
+  "src": "大卫·休谟《论趣味的标准》Y.md"
+ },
+ {
+  "idx": "p027",
+  "dir": "p027-you-xuan-wu-ai-ji",
+  "label": "大西克礼《幽玄·物哀·寂》",
+  "author": "大西克礼",
+  "title": "幽玄·物哀·寂",
+  "src": "大西克礼《幽玄·物哀·寂》WY.md"
+ },
+ {
+  "idx": "p028",
+  "dir": "p028-shu-qing-ge-yao-ji-xu-yan",
+  "label": "威廉·华兹华斯《抒情歌谣集序言》",
+  "author": "威廉·华兹华斯",
+  "title": "抒情歌谣集序言",
+  "src": "威廉·华兹华斯《抒情歌谣集序言》Y.md"
+ },
+ {
+  "idx": "p029",
+  "dir": "p029-dian-ying-shi-shen-me",
+  "label": "安德烈·巴赞《电影是什么》",
+  "author": "安德烈·巴赞",
+  "title": "电影是什么",
+  "src": "安德烈·巴赞《电影是什么》.md"
+ },
+ {
+  "idx": "p030",
+  "dir": "p030-jian-zhu-si-shu",
+  "label": "安德烈亚·帕拉第奥《建筑四书》",
+  "author": "安德烈亚·帕拉第奥",
+  "title": "建筑四书",
+  "src": "安德烈亚·帕拉第奥《建筑四书》LY.md"
+ },
+ {
+  "idx": "p031",
+  "dir": "p031-mei-xue-san-bu",
+  "label": "宗白华《美学散步》",
+  "author": "宗白华",
+  "title": "美学散步",
+  "src": "宗白华《美学散步》Y.md"
+ },
+ {
+  "idx": "p032",
+  "dir": "p032-yi-jing",
+  "label": "宗白华《艺境》",
+  "author": "宗白华",
+  "title": "艺境",
+  "src": "宗白华《艺境》LY.md"
+ },
+ {
+  "idx": "p033",
+  "dir": "p033-shi-de-yi-shu",
+  "label": "尼古拉·布瓦洛《诗的艺术》",
+  "author": "尼古拉·布瓦洛",
+  "title": "诗的艺术",
+  "src": "尼古拉·布瓦洛《诗的艺术》Y.md"
+ },
+ {
+  "idx": "p034",
+  "dir": "p034-guan-xi-mei-xue",
+  "label": "尼古拉·布里欧《关系美学》",
+  "author": "尼古拉·布里欧",
+  "title": "关系美学",
+  "src": "尼古拉·布里欧《关系美学》Y.md"
+ },
+ {
+  "idx": "p035",
+  "dir": "p035-yi-shu-zhe-xue",
+  "label": "弗里德里希·威廉·约瑟夫·谢林《艺术哲学》",
+  "author": "弗里德里希·威廉·约瑟夫·谢林",
+  "title": "艺术哲学",
+  "src": "弗里德里希·威廉·约瑟夫·谢林《艺术哲学》Y.md"
+ },
+ {
+  "idx": "p036",
+  "dir": "p036-zhong-guo-yi-shu-jing-shen",
+  "label": "徐复观《中国艺术精神》",
+  "author": "徐复观",
+  "title": "中国艺术精神",
+  "src": "徐复观《中国艺术精神》Y.md"
+ },
+ {
+  "idx": "p037",
+  "dir": "p037-lun-mei",
+  "label": "德尼·狄德罗《论美》",
+  "author": "德尼·狄德罗",
+  "title": "论美",
+  "src": "德尼·狄德罗《论美》Y.md"
+ },
+ {
+  "idx": "p038",
+  "dir": "p038-yi-shu-de-gu-shi",
+  "label": "恩斯特·贡布里希《艺术的故事》",
+  "author": "恩斯特·贡布里希",
+  "title": "艺术的故事",
+  "src": "恩斯特·贡布里希《艺术的故事》J.md"
+ },
+ {
+  "idx": "p039",
+  "dir": "p039-la-ao-kong",
+  "label": "戈特霍尔德·埃夫莱姆·莱辛《拉奥孔》",
+  "author": "戈特霍尔德·埃夫莱姆·莱辛",
+  "title": "拉奥孔",
+  "src": "戈特霍尔德·埃夫莱姆·莱辛《拉奥孔》.md"
+ },
+ {
+  "idx": "p040",
+  "dir": "p040-wen-xue-zhi-wai",
+  "label": "托尼·本尼特《文学之外》",
+  "author": "托尼·本尼特",
+  "title": "文学之外",
+  "src": "托尼·本尼特《文学之外》Y.md"
+ },
+ {
+  "idx": "p041",
+  "dir": "p041-xue-ke-ben-wei-yi-shu-jiao",
+  "label": "拉尔夫·史密斯等《学科本位艺术教育》",
+  "author": "拉尔夫·史密斯等",
+  "title": "学科本位艺术教育",
+  "src": "拉尔夫·史密斯等《学科本位艺术教育》.md"
+ },
+ {
+  "idx": "p042",
+  "dir": "p042-lun-chong-gao",
+  "label": "朗吉努斯《论崇高》",
+  "author": "朗吉努斯",
+  "title": "论崇高",
+  "src": "朗吉努斯《论崇高》Y.md"
+ },
+ {
+  "idx": "p043",
+  "dir": "p043-wen-yi-xin-li-xue",
+  "label": "朱光潜《文艺心理学》",
+  "author": "朱光潜",
+  "title": "文艺心理学",
+  "src": "朱光潜《文艺心理学》Y.md"
+ },
+ {
+  "idx": "p044",
+  "dir": "p044-tan-mei",
+  "label": "朱光潜《谈美》",
+  "author": "朱光潜",
+  "title": "谈美",
+  "src": "朱光潜《谈美》Y.md"
+ },
+ {
+  "idx": "p045",
+  "dir": "p045-kong-bu-de-li-liang-lun-bei",
+  "label": "朱莉娅·克里斯蒂娃《恐怖的力量：论卑贱》",
+  "author": "朱莉娅·克里斯蒂娃",
+  "title": "恐怖的力量：论卑贱",
+  "src": "朱莉娅·克里斯蒂娃《恐怖的力量：论卑贱》Y.md"
+ },
+ {
+  "idx": "p046",
+  "dir": "p046-mei-de-li-cheng",
+  "label": "李泽厚《美的历程》",
+  "author": "李泽厚",
+  "title": "美的历程",
+  "src": "李泽厚《美的历程》Y.md"
+ },
+ {
+  "idx": "p047",
+  "dir": "p047-mei-yu-lun",
+  "label": "杜卫《美育论》",
+  "author": "杜卫",
+  "title": "美育论",
+  "src": "杜卫《美育论》Y.md"
+ },
+ {
+  "idx": "p048",
+  "dir": "p048-da-xi-bi-a-si-pian",
+  "label": "柏拉图《大希庇阿斯篇》",
+  "author": "柏拉图",
+  "title": "大希庇阿斯篇",
+  "src": "柏拉图《大希庇阿斯篇》Y.md"
+ },
+ {
+  "idx": "p049",
+  "dir": "p049-gong-yi-zhi-dao",
+  "label": "柳宗悦《工艺之道》",
+  "author": "柳宗悦",
+  "title": "工艺之道",
+  "src": "柳宗悦《工艺之道》WY.md"
+ },
+ {
+  "idx": "p050",
+  "dir": "p050-huo-de-yi-shu-huo-de-wen-hua",
+  "label": "格兰姆·查默斯《活的艺术，活的文化》",
+  "author": "格兰姆·查默斯",
+  "title": "活的艺术，活的文化",
+  "src": "格兰姆·查默斯《活的艺术，活的文化》Y.md"
+ },
+ {
+  "idx": "p051",
+  "dir": "p051-mei-xue",
+  "label": "格奥尔格·黑格尔《美学》",
+  "author": "格奥尔格·黑格尔",
+  "title": "美学",
+  "src": "格奥尔格·黑格尔《美学》y.md"
+ },
+ {
+  "idx": "p052",
+  "dir": "p052-zhong-guo-jian-zhu-shi",
+  "label": "梁思成《中国建筑史》",
+  "author": "梁思成",
+  "title": "中国建筑史",
+  "src": "梁思成《中国建筑史》.md"
+ },
+ {
+  "idx": "p053",
+  "dir": "p053-tu-xiang-xue-yan-jiu",
+  "label": "欧文·潘诺夫斯基《图像学研究》",
+  "author": "欧文·潘诺夫斯基",
+  "title": "图像学研究",
+  "src": "欧文·潘诺夫斯基《图像学研究》.md"
+ },
+ {
+  "idx": "p054",
+  "dir": "p054-tu-xiang-shi",
+  "label": "汉斯·贝尔廷《图像史》",
+  "author": "汉斯·贝尔廷",
+  "title": "图像史",
+  "src": "汉斯·贝尔廷《图像史》.md"
+ },
+ {
+  "idx": "p055",
+  "dir": "p055-chao-yue-mei-xue-de-mei-xue",
+  "label": "沃尔夫冈·韦尔施《超越美学的美学》",
+  "author": "沃尔夫冈·韦尔施",
+  "title": "超越美学的美学",
+  "src": "沃尔夫冈·韦尔施《超越美学的美学》Y.md"
+ },
+ {
+  "idx": "p056",
+  "dir": "p056-lun-ren-feng-su-yu-lun-he",
+  "label": "沙夫茨伯里《论人、风俗、舆论和时代的特征》",
+  "author": "沙夫茨伯里",
+  "title": "论人、风俗、舆论和时代的特征",
+  "src": "沙夫茨伯里《论人、风俗、舆论和时代的特征》Y.md"
+ },
+ {
+  "idx": "p057",
+  "dir": "p057-yi-shu-de-zhong-jie",
+  "label": "温尼弗雷德·伯比奇《艺术的终结》",
+  "author": "温尼弗雷德·伯比奇",
+  "title": "艺术的终结",
+  "src": "温尼弗雷德·伯比奇《艺术的终结》LY.md"
+ },
+ {
+  "idx": "p058",
+  "dir": "p058-zhong-guo-mei-shu-xiao-shi",
+  "label": "滕固《中国美术小史》",
+  "author": "滕固",
+  "title": "中国美术小史",
+  "src": "滕固《中国美术小史》.md"
+ },
+ {
+  "idx": "p059",
+  "dir": "p059-li-lun-lv-xing",
+  "label": "爱德华·W·萨义德《理论旅行》",
+  "author": "爱德华·W·萨义德",
+  "title": "理论旅行",
+  "src": "爱德华·W·萨义德《理论旅行》.md"
+ },
+ {
+  "idx": "p060",
+  "dir": "p060-zuo-wei-yi-shu-zhong-de-yin",
+  "label": "爱德华·布洛《作为艺术中的因素与审美原理的心理距离》",
+  "author": "爱德华·布洛",
+  "title": "作为艺术中的因素与审美原理的心理距离",
+  "src": "爱德华·布洛《作为艺术中的因素与审美原理的心理距离》Y.md"
+ },
+ {
+  "idx": "p061",
+  "dir": "p061-mei-xue-li-lun",
+  "label": "特奥多尔·维森格伦德·阿多诺《美学理论》",
+  "author": "特奥多尔·维森格伦德·阿多诺",
+  "title": "美学理论",
+  "src": "特奥多尔·维森格伦德·阿多诺《美学理论》Y.md"
+ },
+ {
+  "idx": "p062",
+  "dir": "p062-shi-jie-she-ji-shi",
+  "label": "王受之《世界设计史》",
+  "author": "王受之",
+  "title": "世界设计史",
+  "src": "王受之《世界设计史》.md"
+ },
+ {
+  "idx": "p063",
+  "dir": "p063-ren-jian-ci-hua",
+  "label": "王国维《人间词话》",
+  "author": "王国维",
+  "title": "人间词话",
+  "src": "王国维《人间词话》Y.md"
+ },
+ {
+  "idx": "p064",
+  "dir": "p064-shan-shui-lun",
+  "label": "王维《山水论》",
+  "author": "王维",
+  "title": "山水论",
+  "src": "王维《山水论》.md"
+ },
+ {
+  "idx": "p065",
+  "dir": "p065-shi-fang-xiang-xiang",
+  "label": "玛克辛·格林《释放想象》",
+  "author": "玛克辛·格林",
+  "title": "释放想象",
+  "src": "玛克辛·格林《释放想象》.md"
+ },
+ {
+  "idx": "p066",
+  "dir": "p066-chuang-zao-xing-xin-ling",
+  "label": "玛格丽特·博登《创造性心灵》",
+  "author": "玛格丽特·博登",
+  "title": "创造性心灵",
+  "src": "玛格丽特·博登《创造性心灵》.md"
+ },
+ {
+  "idx": "p067",
+  "dir": "p067-shi-yong-zhu-yi-mei-xue",
+  "label": "理查德·舒斯特曼《实用主义美学》",
+  "author": "理查德·舒斯特曼",
+  "title": "实用主义美学",
+  "src": "理查德·舒斯特曼《实用主义美学》Y.md"
+ },
+ {
+  "idx": "p068",
+  "dir": "p068-shen-ti-yi-shi-yu-shen-ti",
+  "label": "理查德·舒斯特曼《身体意识与身体美学》",
+  "author": "理查德·舒斯特曼",
+  "title": "身体意识与身体美学",
+  "src": "理查德·舒斯特曼《身体意识与身体美学》.md"
+ },
+ {
+  "idx": "p069",
+  "dir": "p069-she-ying-xiao-shi",
+  "label": "瓦尔特·本雅明《摄影小史》",
+  "author": "瓦尔特·本雅明",
+  "title": "摄影小史",
+  "src": "瓦尔特·本雅明《摄影小史》.md"
+ },
+ {
+  "idx": "p070",
+  "dir": "p070-ji-xie-fu-zhi-shi-dai-de-yi",
+  "label": "瓦尔特·本雅明《机械复制时代的艺术作品》",
+  "author": "瓦尔特·本雅明",
+  "title": "机械复制时代的艺术作品",
+  "src": "瓦尔特·本雅明《机械复制时代的艺术作品》Y.md"
+ },
+ {
+  "idx": "p071",
+  "dir": "p071-bao-hao-si-xuan-yan",
+  "label": "瓦尔特·格罗皮乌斯《包豪斯宣言》",
+  "author": "瓦尔特·格罗皮乌斯",
+  "title": "包豪斯宣言",
+  "src": "瓦尔特·格罗皮乌斯《包豪斯宣言》.md"
+ },
+ {
+  "idx": "p072",
+  "dir": "p072-lun-yi-shu-jing-shen",
+  "label": "瓦西里·康定斯基《论艺术精神》",
+  "author": "瓦西里·康定斯基",
+  "title": "论艺术精神",
+  "src": "瓦西里·康定斯基《论艺术精神》.md"
+ },
+ {
+  "idx": "p073",
+  "dir": "p073-mu-lu-suo-yin",
+  "label": "《目录索引》",
+  "author": "",
+  "title": "目录索引",
+  "src": "目录索引.md"
+ },
+ {
+  "idx": "p074",
+  "dir": "p074-quan-qiu-yi-shu-shi",
+  "label": "简·罗伯森等《全球艺术史》",
+  "author": "简·罗伯森等",
+  "title": "全球艺术史",
+  "src": "简·罗伯森等《全球艺术史》.md"
+ },
+ {
+  "idx": "p075",
+  "dir": "p075-dang-dai-yi-shu-de-zhu-ti",
+  "label": "简·罗伯森等《当代艺术的主题》",
+  "author": "简·罗伯森等",
+  "title": "当代艺术的主题",
+  "src": "简·罗伯森等《当代艺术的主题》.md"
+ },
+ {
+  "idx": "p076",
+  "dir": "p076-xu-shu-xue",
+  "label": "米克·巴尔《叙述学》",
+  "author": "米克·巴尔",
+  "title": "叙述学",
+  "src": "米克·巴尔《叙述学》LY.md"
+ },
+ {
+  "idx": "p077",
+  "dir": "p077-shen-mei-jing-yan-xian",
+  "label": "米凯尔·杜夫海纳《审美经验现象学》",
+  "author": "米凯尔·杜夫海纳",
+  "title": "审美经验现象学",
+  "src": "米凯尔·杜夫海纳《审美经验现象学》Y.md"
+ },
+ {
+  "idx": "p078",
+  "dir": "p078-qian-mian-ying-xiong",
+  "label": "约瑟夫·坎贝尔《千面英雄》",
+  "author": "约瑟夫·坎贝尔",
+  "title": "千面英雄",
+  "src": "约瑟夫·坎贝尔《千面英雄》.md"
+ },
+ {
+  "idx": "p079",
+  "dir": "p079-mei-yu-shu-jian",
+  "label": "约翰·克里斯托弗·弗里德里希·席勒《美育书简》",
+  "author": "约翰·克里斯托弗·弗里德里希·席勒",
+  "title": "美育书简",
+  "src": "约翰·克里斯托弗·弗里德里希·席勒《美育书简》Y.md"
+ },
+ {
+  "idx": "p080",
+  "dir": "p080-ge-de-tan-hua-lu",
+  "label": "约翰·彼得·爱克曼《歌德谈话录》",
+  "author": "约翰·彼得·爱克曼",
+  "title": "歌德谈话录",
+  "src": "约翰·彼得·爱克曼《歌德谈话录》Y.md"
+ },
+ {
+  "idx": "p081",
+  "dir": "p081-jian-zhu-de-qi-zhan-deng",
+  "label": "约翰·拉斯金《建筑的七盏灯》",
+  "author": "约翰·拉斯金",
+  "title": "建筑的七盏灯",
+  "src": "约翰·拉斯金《建筑的七盏灯》LY.md"
+ },
+ {
+  "idx": "p082",
+  "dir": "p082-yi-shu-ji-jing-yan",
+  "label": "约翰·杜威《艺术即经验》",
+  "author": "约翰·杜威",
+  "title": "艺术即经验",
+  "src": "约翰·杜威《艺术即经验》Y.md"
+ },
+ {
+  "idx": "p083",
+  "dir": "p083-yi-shu-de-yu-yan",
+  "label": "纳尔逊·古德曼《艺术的语言》",
+  "author": "纳尔逊·古德曼",
+  "title": "艺术的语言",
+  "src": "纳尔逊·古德曼《艺术的语言》Y.md"
+ },
+ {
+  "idx": "p084",
+  "dir": "p084-zuo-wei-shou-fa-de-yi-shu",
+  "label": "维克多·什克洛夫斯基《作为手法的艺术》",
+  "author": "维克多·什克洛夫斯基",
+  "title": "作为手法的艺术",
+  "src": "维克多·什克洛夫斯基《作为手法的艺术》LY.md"
+ },
+ {
+  "idx": "p085",
+  "dir": "p085-wei-zhen-shi-shi-jie-she-ji",
+  "label": "维克多·帕帕奈克《为真实世界设计》",
+  "author": "维克多·帕帕奈克",
+  "title": "为真实世界设计",
+  "src": "维克多·帕帕奈克《为真实世界设计》.md"
+ },
+ {
+  "idx": "p086",
+  "dir": "p086-shi-jie-she-ji-shi",
+  "label": "维克多·马格林《世界设计史》",
+  "author": "维克多·马格林",
+  "title": "世界设计史",
+  "src": "维克多·马格林《世界设计史》.md"
+ },
+ {
+  "idx": "p087",
+  "dir": "p087-jian-zhu-de-fu-za-xing-yu",
+  "label": "罗伯特·文丘里《建筑的复杂性与矛盾性》",
+  "author": "罗伯特·文丘里",
+  "title": "建筑的复杂性与矛盾性",
+  "src": "罗伯特·文丘里《建筑的复杂性与矛盾性》LY.md"
+ },
+ {
+  "idx": "p088",
+  "dir": "p088-fu-hao-xue-mei-xue",
+  "label": "罗兰·巴特《符号学美学》",
+  "author": "罗兰·巴特",
+  "title": "符号学美学",
+  "src": "罗兰·巴特《符号学美学》Y.md"
+ },
+ {
+  "idx": "p089",
+  "dir": "p089-yi-shu-yuan-li",
+  "label": "罗宾·乔治·科林伍德《艺术原理》",
+  "author": "罗宾·乔治·科林伍德",
+  "title": "艺术原理",
+  "src": "罗宾·乔治·科林伍德《艺术原理》Y.md"
+ },
+ {
+  "idx": "p090",
+  "dir": "p090-qian-wei-de-yuan-chuang-xing",
+  "label": "罗莎琳·克劳斯《前卫的原创性》",
+  "author": "罗莎琳·克劳斯",
+  "title": "前卫的原创性",
+  "src": "罗莎琳·克劳斯《前卫的原创性》LY.md"
+ },
+ {
+  "idx": "p091",
+  "dir": "p091-zi-ran-yu-jing-guan-de-mei",
+  "label": "艾伦·卡尔松《自然与景观的美学》",
+  "author": "艾伦·卡尔松",
+  "title": "自然与景观的美学",
+  "src": "艾伦·卡尔松《自然与景观的美学》.md"
+ },
+ {
+  "idx": "p092",
+  "dir": "p092-yi-shu-de-wei-jie",
+  "label": "艾伦·狄波顿等《艺术的慰藉》",
+  "author": "艾伦·狄波顿等",
+  "title": "艺术的慰藉",
+  "src": "艾伦·狄波顿等《艺术的慰藉》.md"
+ },
+ {
+  "idx": "p093",
+  "dir": "p093-qing-gan-yu-xing-shi",
+  "label": "苏珊·朗格《情感与形式》",
+  "author": "苏珊·朗格",
+  "title": "情感与形式",
+  "src": "苏珊·朗格《情感与形式》Y.md"
+ },
+ {
+  "idx": "p094",
+  "dir": "p094-fan-dui-chan-shi",
+  "label": "苏珊·桑塔格《反对阐释》",
+  "author": "苏珊·桑塔格",
+  "title": "反对阐释",
+  "src": "苏珊·桑塔格《反对阐释》LY.md"
+ },
+ {
+  "idx": "p095",
+  "dir": "p095-yi-shu-gai-zao-da-nao",
+  "label": "苏珊·马格萨门等《艺术改造大脑》",
+  "author": "苏珊·马格萨门等",
+  "title": "艺术改造大脑",
+  "src": "苏珊·马格萨门等《艺术改造大脑》.md"
+ },
+ {
+  "idx": "p096",
+  "dir": "p096-yan-yu-xin",
+  "label": "莫里斯·梅洛-庞蒂《眼与心》",
+  "author": "莫里斯·梅洛-庞蒂",
+  "title": "眼与心",
+  "src": "莫里斯·梅洛-庞蒂《眼与心》.md"
+ },
+ {
+  "idx": "p097",
+  "dir": "p097-yi-mei-yu-dai-zong-jiao-shuo",
+  "label": "蔡元培《以美育代宗教说》",
+  "author": "蔡元培",
+  "title": "以美育代宗教说",
+  "src": "蔡元培《以美育代宗教说》Y.md"
+ },
+ {
+  "idx": "p098",
+  "dir": "p098-mei-miao-xue-shuo",
+  "label": "西周《美妙学説》",
+  "author": "西周",
+  "title": "美妙学説",
+  "src": "西周《美妙学説》LY.md"
+ },
+ {
+  "idx": "p099",
+  "dir": "p099-yin-yi-li-zan",
+  "label": "谷崎润一郎《阴翳礼赞》",
+  "author": "谷崎润一郎",
+  "title": "阴翳礼赞",
+  "src": "谷崎润一郎《阴翳礼赞》WY.md"
+ },
+ {
+  "idx": "p100",
+  "dir": "p100-mei-xue",
+  "label": "贝奈戴托·克罗齐《美学》",
+  "author": "贝奈戴托·克罗齐",
+  "title": "美学",
+  "src": "贝奈戴托·克罗齐《美学》Y.md"
+ },
+ {
+  "idx": "p101",
+  "dir": "p101-mei-xue-yuan-li",
+  "label": "贝奈戴托·克罗齐《美学原理》",
+  "author": "贝奈戴托·克罗齐",
+  "title": "美学原理",
+  "src": "贝奈戴托·克罗齐《美学原理》Y.md"
+ },
+ {
+  "idx": "p102",
+  "dir": "p102-tong-guo-yi-shu-de-jiao-yu",
+  "label": "赫伯特·里德《通过艺术的教育》",
+  "author": "赫伯特·里德",
+  "title": "通过艺术的教育",
+  "src": "赫伯特·里德《通过艺术的教育》Y.md"
+ },
+ {
+  "idx": "p103",
+  "dir": "p103-shen-mei-zhi-wei",
+  "label": "赫伯特·马尔库塞《审美之维》",
+  "author": "赫伯特·马尔库塞",
+  "title": "审美之维",
+  "src": "赫伯特·马尔库塞《审美之维》Y.md"
+ },
+ {
+  "idx": "p104",
+  "dir": "p104-mei-xue-yu-yi-shu-jiao-yu",
+  "label": "迈克尔·J·帕森斯等《美学与艺术教育》",
+  "author": "迈克尔·J·帕森斯等",
+  "title": "美学与艺术教育",
+  "src": "迈克尔·J·帕森斯等《美学与艺术教育》.md"
+ },
+ {
+  "idx": "p105",
+  "dir": "p105-wo-men-ru-he-li-jie-yi-shu",
+  "label": "迈克尔·帕森斯《我们如何理解艺术》",
+  "author": "迈克尔·帕森斯",
+  "title": "我们如何理解艺术",
+  "src": "迈克尔·帕森斯《我们如何理解艺术》Y.md"
+ },
+ {
+  "idx": "p106",
+  "dir": "p106-yi-shu-yu-wei-lai",
+  "label": "道格拉斯·戴维斯《艺术与未来》",
+  "author": "道格拉斯·戴维斯",
+  "title": "艺术与未来",
+  "src": "道格拉斯·戴维斯《艺术与未来》.md"
+ },
+ {
+  "idx": "p107",
+  "dir": "p107-lin-quan-gao-zhi",
+  "label": "郭熙《林泉高致》",
+  "author": "郭熙",
+  "title": "林泉高致",
+  "src": "郭熙《林泉高致》.md"
+ },
+ {
+  "idx": "p108",
+  "dir": "p108-guan-zhui-bian",
+  "label": "钱钟书《管锥编》",
+  "author": "钱钟书",
+  "title": "管锥编",
+  "src": "钱钟书《管锥编》.md"
+ },
+ {
+  "idx": "p109",
+  "dir": "p109-ping-chang-wu-de-zhuan-hua",
+  "label": "阿瑟·C.丹托《平常物的转化》",
+  "author": "阿瑟·C.丹托",
+  "title": "平常物的转化",
+  "src": "阿瑟·C.丹托《平常物的转化》Y.md"
+ },
+ {
+  "idx": "p110",
+  "dir": "p110-yi-shu-jie",
+  "label": "阿瑟·丹托《艺术界》",
+  "author": "阿瑟·丹托",
+  "title": "艺术界",
+  "src": "阿瑟·丹托《艺术界》Y.md"
+ },
+ {
+  "idx": "p111",
+  "dir": "p111-tu-xiang-shi-dai",
+  "label": "阿莱西·艾尔雅维茨《图像时代》",
+  "author": "阿莱西·艾尔雅维茨",
+  "title": "图像时代",
+  "src": "阿莱西·艾尔雅维茨《图像时代》Y.md"
+ },
+ {
+  "idx": "p112",
+  "dir": "p112-shen-mei-ti-yan-de-xian",
+  "label": "阿诺德·伯林特《审美体验的现象学》",
+  "author": "阿诺德·伯林特",
+  "title": "审美体验的现象学",
+  "src": "阿诺德·伯林特《审美体验的现象学》Y.md"
+ },
+ {
+  "idx": "p113",
+  "dir": "p113-huan-jing-mei-xue",
+  "label": "阿诺德·贝林特《环境美学》",
+  "author": "阿诺德·贝林特",
+  "title": "环境美学",
+  "src": "阿诺德·贝林特《环境美学》Y.md"
+ },
+ {
+  "idx": "p114",
+  "dir": "p114-yi-shu-yu-jie-ru",
+  "label": "阿诺德·贝林特《艺术与介入》",
+  "author": "阿诺德·贝林特",
+  "title": "艺术与介入",
+  "src": "阿诺德·贝林特《艺术与介入》Y.md"
+ },
+ {
+  "idx": "p115",
+  "dir": "p115-zhuang-shi-yu-zui-e",
+  "label": "阿道夫·路斯《装饰与罪恶》",
+  "author": "阿道夫·路斯",
+  "title": "装饰与罪恶",
+  "src": "阿道夫·路斯《装饰与罪恶》SY.md"
+ },
+ {
+  "idx": "p116",
+  "dir": "p116-yi-shu-zhe-xue",
+  "label": "阿道尔夫·丹纳《艺术哲学》",
+  "author": "阿道尔夫·丹纳",
+  "title": "艺术哲学",
+  "src": "阿道尔夫·丹纳《艺术哲学》.md"
+ },
+ {
+  "idx": "p117",
+  "dir": "p117-shen-mei-wu-yi-shi",
+  "label": "雅克·朗西埃《审美无意识》",
+  "author": "雅克·朗西埃",
+  "title": "审美无意识",
+  "src": "雅克·朗西埃《审美无意识》Y.md"
+ },
+ {
+  "idx": "p118",
+  "dir": "p118-yi-shu-zuo-pin-de-ben-yuan",
+  "label": "马丁·海德格尔《艺术作品的本源》",
+  "author": "马丁·海德格尔",
+  "title": "艺术作品的本源",
+  "src": "马丁·海德格尔《艺术作品的本源》Y.md"
+ },
+ {
+  "idx": "p119",
+  "dir": "p119-jian-zhu-shi-shu",
+  "label": "马尔库斯·维特鲁威·波利奥《建筑十书》",
+  "author": "马尔库斯·维特鲁威·波利奥",
+  "title": "建筑十书",
+  "src": "马尔库斯·维特鲁威·波利奥《建筑十书》LY.md"
+ },
+ {
+  "idx": "p120",
+  "dir": "p120-yi-shu-shi-zhi-jue",
+  "label": "鲁道夫·阿恩海姆《艺术视知觉》",
+  "author": "鲁道夫·阿恩海姆",
+  "title": "艺术视知觉",
+  "src": "鲁道夫·阿恩海姆《艺术视知觉》.md"
+ },
+ {
+  "idx": "p121",
+  "dir": "p121-mei-xue",
+  "label": "鲍姆嘉登《美学》",
+  "author": "鲍姆嘉登",
+  "title": "美学",
+  "src": "鲍姆嘉登《美学》Y.md"
+ }
+]
