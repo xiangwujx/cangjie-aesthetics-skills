@@ -2,13 +2,13 @@
 
 共 121 册，按文件名字序编为 p001–p121。各册索引随蒸馏进度建立。
 
-- **世阿弥《风姿花传》** → [书目索引](books/p001-feng-zi-hua-chuan/SKILL-INDEX.md)
+- **世阿弥《风姿花传》** → [书目索引](books/p001-feng-zi-hua-zhuan/SKILL-INDEX.md)
 - **乔治·巴塔耶《情色论》** → [书目索引](books/p002-qing-se-lun/SKILL-INDEX.md)
 - **乔治·桑塔耶纳《美感》** → [书目索引](books/p003-mei-gan/SKILL-INDEX.md)
-- **乔治·迪基《艺术与审美》** → [书目索引](books/p004-yi-shu-yu-shen-mei/SKILL-INDEX.md)
+- **乔治·迪基《艺术与审美》** → [书目索引](books/p004-yi-zhu-yu-shen-mei/SKILL-INDEX.md)
 - **亚里士多德《诗学》** → [书目索引](books/p005-shi-xue/SKILL-INDEX.md)
 - **伊曼努尔·康德《判断力批判》** → [书目索引](books/p006-pan-duan-li-pi-pan/SKILL-INDEX.md)
-- **克莱夫·贝尔《艺术》** → [书目索引](books/p007-yi-shu/SKILL-INDEX.md)
+- **克莱夫·贝尔《艺术》** → [书目索引](books/p007-yi-zhu/SKILL-INDEX.md)
 - **克莱门特·格林伯格《现代主义绘画》** → [书目索引](books/p008-xian-dai-zhu-yi-hui-hua/SKILL-INDEX.md)
 - **冈仓天心《茶之书》** → [书目索引](books/p009-cha-zhi-shu/SKILL-INDEX.md)
 - **凯茜·马尔奇奥迪《艺术治疗》** → [书目索引](books/p010-yi-shu-zhi-liao/SKILL-INDEX.md)
