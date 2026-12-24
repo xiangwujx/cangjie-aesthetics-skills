@@ -62,7 +62,7 @@
 | 54 | 汉斯·贝尔廷《图像史》 | 已蒸馏 8 张 | `books/p054-tu-xiang-shi/` |
 | 55 | 沃尔夫冈·韦尔施《超越美学的美学》 | 已蒸馏 9 张 | `books/p055-chao-yue-mei-xue-de-mei-xue/` |
 | 56 | 沙夫茨伯里《论人、风俗、舆论和时代的特征》 | 已蒸馏 9 张 | `books/p056-lun-ren-feng-su-yu-lun-he/` |
-| 57 | 温尼弗雷德·伯比奇《艺术的终结》 | 待蒸馏 | `books/p057-yi-shu-de-zhong-jie/` |
+| 57 | 温尼弗雷德·伯比奇《艺术的终结》 | 已蒸馏 8 张 | `books/p057-yi-shu-de-zhong-jie/` |
 | 58 | 滕固《中国美术小史》 | 待蒸馏 | `books/p058-zhong-guo-mei-shu-xiao-shi/` |
 | 59 | 爱德华·W·萨义德《理论旅行》 | 待蒸馏 | `books/p059-li-lun-lv-xing/` |
 | 60 | 爱德华·布洛《作为艺术中的因素与审美原理的心理距离》 | 待蒸馏 | `books/p060-zuo-wei-yi-shu-zhong-de-yin/` |
