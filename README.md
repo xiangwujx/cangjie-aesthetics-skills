@@ -85,7 +85,7 @@
 | 77 | 米凯尔·杜夫海纳《审美经验现象学》 | 已蒸馏 9 张 | `books/p077-shen-mei-jing-yan-xian/` |
 | 78 | 约瑟夫·坎贝尔《千面英雄》 | 已蒸馏 9 张 | `books/p078-qian-mian-ying-xiong/` |
 | 79 | 约翰·克里斯托弗·弗里德里希·席勒《美育书简》 | 待蒸馏 | `books/p079-mei-yu-shu-jian/` |
-| 80 | 约翰·彼得·爱克曼《歌德谈话录》 | 待蒸馏 | `books/p080-ge-de-tan-hua-lu/` |
+| 80 | 约翰·彼得·爱克曼《歌德谈话录》 | 已蒸馏 9 张 | `books/p080-ge-de-tan-hua-lu/` |
 | 81 | 约翰·拉斯金《建筑的七盏灯》 | 待蒸馏 | `books/p081-jian-zhu-de-qi-zhan-deng/` |
 | 82 | 约翰·杜威《艺术即经验》 | 待蒸馏 | `books/p082-yi-shu-ji-jing-yan/` |
 | 83 | 纳尔逊·古德曼《艺术的语言》 | 待蒸馏 | `books/p083-yi-shu-de-yu-yan/` |
