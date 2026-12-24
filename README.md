@@ -36,7 +36,7 @@
 | 28 | 威廉·华兹华斯《抒情歌谣集序言》 | 已蒸馏 8 张 | `books/p028-shu-qing-ge-yao-ji-xu-yan/` |
 | 29 | 安德烈·巴赞《电影是什么》 | 已蒸馏 8 张 | `books/p029-dian-ying-shi-shen-me/` |
 | 30 | 安德烈亚·帕拉第奥《建筑四书》 | 已蒸馏 8 张 | `books/p030-jian-zhu-si-shu/` |
-| 31 | 宗白华《美学散步》 | 待蒸馏 | `books/p031-mei-xue-san-bu/` |
+| 31 | 宗白华《美学散步》 | 已蒸馏 9 张 | `books/p031-mei-xue-san-bu/` |
 | 32 | 宗白华《艺境》 | 待蒸馏 | `books/p032-yi-jing/` |
 | 33 | 尼古拉·布瓦洛《诗的艺术》 | 待蒸馏 | `books/p033-shi-de-yi-shu/` |
 | 34 | 尼古拉·布里欧《关系美学》 | 待蒸馏 | `books/p034-guan-xi-mei-xue/` |
