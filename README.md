@@ -94,7 +94,7 @@
 | 86 | 维克多·马格林《世界设计史》 | 已蒸馏 10 张 | `books/p086-shi-jie-she-ji-shi/` |
 | 87 | 罗伯特·文丘里《建筑的复杂性与矛盾性》 | 已蒸馏 10 张 | `books/p087-jian-zhu-de-fu-za-xing-yu/` |
 | 88 | 罗兰·巴特《符号学美学》 | 已蒸馏 10 张 | `books/p088-fu-hao-xue-mei-xue/` |
-| 89 | 罗宾·乔治·科林伍德《艺术原理》 | 待蒸馏 | `books/p089-yi-shu-yuan-li/` |
+| 89 | 罗宾·乔治·科林伍德《艺术原理》 | 已蒸馏 10 张 | `books/p089-yi-shu-yuan-li/` |
 | 90 | 罗莎琳·克劳斯《前卫的原创性》 | 待蒸馏 | `books/p090-qian-wei-de-yuan-chuang-xing/` |
 | 91 | 艾伦·卡尔松《自然与景观的美学》 | 待蒸馏 | `books/p091-zi-ran-yu-jing-guan-de-mei/` |
 | 92 | 艾伦·狄波顿等《艺术的慰藉》 | 待蒸馏 | `books/p092-yi-shu-de-wei-jie/` |
