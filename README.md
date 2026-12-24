@@ -76,7 +76,7 @@
 | 68 | 理查德·舒斯特曼《身体意识与身体美学》 | 已蒸馏 9 张 | `books/p068-shen-ti-yi-shi-yu-shen-ti/` |
 | 69 | 瓦尔特·本雅明《摄影小史》 | 已蒸馏 9 张 | `books/p069-she-ying-xiao-shi/` |
 | 70 | 瓦尔特·本雅明《机械复制时代的艺术作品》 | 已蒸馏 9 张 | `books/p070-ji-xie-fu-zhi-shi-dai-de-yi/` |
-| 71 | 瓦尔特·格罗皮乌斯《包豪斯宣言》 | 待蒸馏 | `books/p071-bao-hao-si-xuan-yan/` |
+| 71 | 瓦尔特·格罗皮乌斯《包豪斯宣言》 | 已蒸馏 9 张 | `books/p071-bao-hao-si-xuan-yan/` |
 | 72 | 瓦西里·康定斯基《论艺术精神》 | 待蒸馏 | `books/p072-lun-yi-shu-jing-shen/` |
 | 73 | 《目录索引》 | 待蒸馏 | `books/p073-mu-lu-suo-yin/` |
 | 74 | 简·罗伯森等《全球艺术史》 | 待蒸馏 | `books/p074-quan-qiu-yi-shu-shi/` |
