@@ -39,7 +39,7 @@
 | 31 | 宗白华《美学散步》 | 已蒸馏 9 张 | `books/p031-mei-xue-san-bu/` |
 | 32 | 宗白华《艺境》 | 已蒸馏 9 张 | `books/p032-yi-jing/` |
 | 33 | 尼古拉·布瓦洛《诗的艺术》 | 已蒸馏 8 张 | `books/p033-shi-de-yi-shu/` |
-| 34 | 尼古拉·布里欧《关系美学》 | 待蒸馏 | `books/p034-guan-xi-mei-xue/` |
+| 34 | 尼古拉·布里欧《关系美学》 | 已蒸馏 8 张 | `books/p034-guan-xi-mei-xue/` |
 | 35 | 弗里德里希·威廉·约瑟夫·谢林《艺术哲学》 | 待蒸馏 | `books/p035-yi-shu-zhe-xue/` |
 | 36 | 徐复观《中国艺术精神》 | 待蒸馏 | `books/p036-zhong-guo-yi-shu-jing-shen/` |
 | 37 | 德尼·狄德罗《论美》 | 待蒸馏 | `books/p037-lun-mei/` |
