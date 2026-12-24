@@ -80,7 +80,7 @@
 | 72 | 瓦西里·康定斯基《论艺术精神》 | 已蒸馏 9 张 | `books/p072-lun-yi-shu-jing-shen/` |
 | 73 | 《目录索引》 | 待蒸馏 | `books/p073-mu-lu-suo-yin/` |
 | 74 | 简·罗伯森等《全球艺术史》 | 已蒸馏 9 张 | `books/p074-quan-qiu-yi-shu-shi/` |
-| 75 | 简·罗伯森等《当代艺术的主题》 | 待蒸馏 | `books/p075-dang-dai-yi-shu-de-zhu-ti/` |
+| 75 | 简·罗伯森等《当代艺术的主题》 | 已蒸馏 9 张 | `books/p075-dang-dai-yi-shu-de-zhu-ti/` |
 | 76 | 米克·巴尔《叙述学》 | 待蒸馏 | `books/p076-xu-shu-xue/` |
 | 77 | 米凯尔·杜夫海纳《审美经验现象学》 | 待蒸馏 | `books/p077-shen-mei-jing-yan-xian/` |
 | 78 | 约瑟夫·坎贝尔《千面英雄》 | 待蒸馏 | `books/p078-qian-mian-ying-xiong/` |
