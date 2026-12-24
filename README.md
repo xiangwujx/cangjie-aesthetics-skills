@@ -33,7 +33,7 @@
 | 25 | 埃德蒙·博克《论崇高与美两种观念的根源》 | 已蒸馏 8 张 | `books/p025-lun-chong-gao-yu-mei-liang/` |
 | 26 | 大卫·休谟《论趣味的标准》 | 已蒸馏 8 张 | `books/p026-lun-qu-wei-de-biao-zhun/` |
 | 27 | 大西克礼《幽玄·物哀·寂》 | 已蒸馏 8 张 | `books/p027-you-xuan-wu-ai-ji/` |
-| 28 | 威廉·华兹华斯《抒情歌谣集序言》 | 待蒸馏 | `books/p028-shu-qing-ge-yao-ji-xu-yan/` |
+| 28 | 威廉·华兹华斯《抒情歌谣集序言》 | 已蒸馏 8 张 | `books/p028-shu-qing-ge-yao-ji-xu-yan/` |
 | 29 | 安德烈·巴赞《电影是什么》 | 待蒸馏 | `books/p029-dian-ying-shi-shen-me/` |
 | 30 | 安德烈亚·帕拉第奥《建筑四书》 | 待蒸馏 | `books/p030-jian-zhu-si-shu/` |
 | 31 | 宗白华《美学散步》 | 待蒸馏 | `books/p031-mei-xue-san-bu/` |
