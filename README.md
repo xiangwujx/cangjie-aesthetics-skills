@@ -120,7 +120,7 @@
 | 112 | 阿诺德·伯林特《审美体验的现象学》 | 待蒸馏 | `books/p112-shen-mei-ti-yan-de-xian/` |
 | 113 | 阿诺德·贝林特《环境美学》 | 已蒸馏 10 张 | `books/p113-huan-jing-mei-xue/` |
 | 114 | 阿诺德·贝林特《艺术与介入》 | 已蒸馏 10 张 | `books/p114-yi-shu-yu-jie-ru/` |
-| 115 | 阿道夫·路斯《装饰与罪恶》 | 待蒸馏 | `books/p115-zhuang-shi-yu-zui-e/` |
+| 115 | 阿道夫·路斯《装饰与罪恶》 | 已蒸馏 10 张 | `books/p115-zhuang-shi-yu-zui-e/` |
 | 116 | 阿道尔夫·丹纳《艺术哲学》 | 待蒸馏 | `books/p116-yi-shu-zhe-xue/` |
 | 117 | 雅克·朗西埃《审美无意识》 | 待蒸馏 | `books/p117-shen-mei-wu-yi-shi/` |
 | 118 | 马丁·海德格尔《艺术作品的本源》 | 待蒸馏 | `books/p118-yi-shu-zuo-pin-de-ben-yuan/` |
