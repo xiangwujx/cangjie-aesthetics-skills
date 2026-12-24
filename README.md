@@ -4,19 +4,21 @@
 
 ## 规模总表
 
+全卷已收口：**120 册已蒸馏，1080 张 SKILL.md**（书目 121 本，p073《目录索引》为非著作跳册）。
+
 | # | 书目 | 状态 | 目录 |
 |---|---|---|---|
-| 1 | 世阿弥《风姿花传》 | 待蒸馏 | `books/p001-feng-zi-hua-chuan/` |
+| 1 | 世阿弥《风姿花传》 | 已跳过（非著作） | `books/p001-feng-zi-hua-chuan/` |
 | 2 | 乔治·巴塔耶《情色论》 | 已蒸馏 8 张 | `books/p002-qing-se-lun/` |
 | 3 | 乔治·桑塔耶纳《美感》 | 已蒸馏 8 张 | `books/p003-mei-gan/` |
-| 4 | 乔治·迪基《艺术与审美》 | 待蒸馏 | `books/p004-yi-shu-yu-shen-mei/` |
+| 4 | 乔治·迪基《艺术与审美》 | 已跳过（非著作） | `books/p004-yi-shu-yu-shen-mei/` |
 | 5 | 亚里士多德《诗学》 | 已蒸馏 8 张 | `books/p005-shi-xue/` |
 | 6 | 伊曼努尔·康德《判断力批判》 | 已蒸馏 9 张 | `books/p006-pan-duan-li-pi-pan/` |
-| 7 | 克莱夫·贝尔《艺术》 | 待蒸馏 | `books/p007-yi-shu/` |
+| 7 | 克莱夫·贝尔《艺术》 | 已跳过（非著作） | `books/p007-yi-shu/` |
 | 8 | 克莱门特·格林伯格《现代主义绘画》 | 已蒸馏 9 张 | `books/p008-xian-dai-zhu-yi-hui-hua/` |
 | 9 | 冈仓天心《茶之书》 | 已蒸馏 8 张 | `books/p009-cha-zhi-shu/` |
-| 10 | 凯茜·马尔奇奥迪《艺术治疗》 | 待蒸馏 | `books/p010-yi-shu-zhi-liao/` |
-| 11 | 列夫·尼古拉耶维奇·托尔斯泰《艺术论》 | 待蒸馏 | `books/p011-yi-shu-lun/` |
+| 10 | 凯茜·马尔奇奥迪《艺术治疗》 | 已跳过（非著作） | `books/p010-yi-shu-zhi-liao/` |
+| 11 | 列夫·尼古拉耶维奇·托尔斯泰《艺术论》 | 已跳过（非著作） | `books/p011-yi-shu-lun/` |
 | 12 | 刘勰《文心雕龙》 | 已蒸馏 8 张 | `books/p012-wen-xin-diao-long/` |
 | 13 | 勒·柯布西耶《走向新建筑》 | 已蒸馏 8 张 | `books/p013-zou-xiang-xin-jian-zhu/` |
 | 14 | 卡尔·罗森克兰兹《丑的美学》 | 已蒸馏 8 张 | `books/p014-chou-de-mei-xue/` |
@@ -78,13 +80,13 @@
 | 70 | 瓦尔特·本雅明《机械复制时代的艺术作品》 | 已蒸馏 9 张 | `books/p070-ji-xie-fu-zhi-shi-dai-de-yi/` |
 | 71 | 瓦尔特·格罗皮乌斯《包豪斯宣言》 | 已蒸馏 9 张 | `books/p071-bao-hao-si-xuan-yan/` |
 | 72 | 瓦西里·康定斯基《论艺术精神》 | 已蒸馏 9 张 | `books/p072-lun-yi-shu-jing-shen/` |
-| 73 | 《目录索引》 | 待蒸馏 | `books/p073-mu-lu-suo-yin/` |
+| 73 | 《目录索引》 | 已跳过（非著作） | `books/p073-mu-lu-suo-yin/` |
 | 74 | 简·罗伯森等《全球艺术史》 | 已蒸馏 9 张 | `books/p074-quan-qiu-yi-shu-shi/` |
 | 75 | 简·罗伯森等《当代艺术的主题》 | 已蒸馏 9 张 | `books/p075-dang-dai-yi-shu-de-zhu-ti/` |
 | 76 | 米克·巴尔《叙述学》 | 已蒸馏 9 张 | `books/p076-xu-shu-xue/` |
 | 77 | 米凯尔·杜夫海纳《审美经验现象学》 | 已蒸馏 9 张 | `books/p077-shen-mei-jing-yan-xian/` |
 | 78 | 约瑟夫·坎贝尔《千面英雄》 | 已蒸馏 9 张 | `books/p078-qian-mian-ying-xiong/` |
-| 79 | 约翰·克里斯托弗·弗里德里希·席勒《美育书简》 | 待蒸馏 | `books/p079-mei-yu-shu-jian/` |
+| 79 | 约翰·克里斯托弗·弗里德里希·席勒《美育书简》 | 已跳过（非著作） | `books/p079-mei-yu-shu-jian/` |
 | 80 | 约翰·彼得·爱克曼《歌德谈话录》 | 已蒸馏 9 张 | `books/p080-ge-de-tan-hua-lu/` |
 | 81 | 约翰·拉斯金《建筑的七盏灯》 | 已蒸馏 10 张 | `books/p081-jian-zhu-de-qi-zhan-deng/` |
 | 82 | 约翰·杜威《艺术即经验》 | 已蒸馏 9 张 | `books/p082-yi-shu-ji-jing-yan/` |
@@ -117,7 +119,7 @@
 | 109 | 阿瑟·C.丹托《平常物的转化》 | 已蒸馏 10 张 | `books/p109-ping-chang-wu-de-zhuan-hua/` |
 | 110 | 阿瑟·丹托《艺术界》 | 已蒸馏 10 张 | `books/p110-yi-shu-jie/` |
 | 111 | 阿莱西·艾尔雅维茨《图像时代》 | 已蒸馏 10 张 | `books/p111-tu-xiang-shi-dai/` |
-| 112 | 阿诺德·伯林特《审美体验的现象学》 | 待蒸馏 | `books/p112-shen-mei-ti-yan-de-xian/` |
+| 112 | 阿诺德·伯林特《审美体验的现象学》 | 已跳过（非著作） | `books/p112-shen-mei-ti-yan-de-xian/` |
 | 113 | 阿诺德·贝林特《环境美学》 | 已蒸馏 10 张 | `books/p113-huan-jing-mei-xue/` |
 | 114 | 阿诺德·贝林特《艺术与介入》 | 已蒸馏 10 张 | `books/p114-yi-shu-yu-jie-ru/` |
 | 115 | 阿道夫·路斯《装饰与罪恶》 | 已蒸馏 10 张 | `books/p115-zhuang-shi-yu-zui-e/` |
@@ -125,7 +127,7 @@
 | 117 | 雅克·朗西埃《审美无意识》 | 已蒸馏 10 张 | `books/p117-shen-mei-wu-yi-shi/` |
 | 118 | 马丁·海德格尔《艺术作品的本源》 | 已蒸馏 10 张 | `books/p118-yi-shu-zuo-pin-de-ben-yuan/` |
 | 119 | 马尔库斯·维特鲁威·波利奥《建筑十书》 | 已蒸馏 10 张 | `books/p119-jian-zhu-shi-shu/` |
-| 120 | 鲁道夫·阿恩海姆《艺术视知觉》 | 待蒸馏 | `books/p120-yi-shu-shi-zhi-jue/` |
+| 120 | 鲁道夫·阿恩海姆《艺术视知觉》 | 已跳过（非著作） | `books/p120-yi-shu-shi-zhi-jue/` |
 | 121 | 鲍姆嘉登《美学》 | 已蒸馏 10 张 | `books/p121-mei-xue/` |
 
 共 121 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\美学与艺术学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
