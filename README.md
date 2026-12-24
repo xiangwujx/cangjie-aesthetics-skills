@@ -79,7 +79,7 @@
 | 71 | 瓦尔特·格罗皮乌斯《包豪斯宣言》 | 已蒸馏 9 张 | `books/p071-bao-hao-si-xuan-yan/` |
 | 72 | 瓦西里·康定斯基《论艺术精神》 | 已蒸馏 9 张 | `books/p072-lun-yi-shu-jing-shen/` |
 | 73 | 《目录索引》 | 待蒸馏 | `books/p073-mu-lu-suo-yin/` |
-| 74 | 简·罗伯森等《全球艺术史》 | 待蒸馏 | `books/p074-quan-qiu-yi-shu-shi/` |
+| 74 | 简·罗伯森等《全球艺术史》 | 已蒸馏 9 张 | `books/p074-quan-qiu-yi-shu-shi/` |
 | 75 | 简·罗伯森等《当代艺术的主题》 | 待蒸馏 | `books/p075-dang-dai-yi-shu-de-zhu-ti/` |
 | 76 | 米克·巴尔《叙述学》 | 待蒸馏 | `books/p076-xu-shu-xue/` |
 | 77 | 米凯尔·杜夫海纳《审美经验现象学》 | 待蒸馏 | `books/p077-shen-mei-jing-yan-xian/` |
