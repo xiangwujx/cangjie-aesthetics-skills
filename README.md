@@ -49,7 +49,7 @@
 | 41 | 拉尔夫·史密斯等《学科本位艺术教育》 | 已蒸馏 8 张 | `books/p041-xue-ke-ben-wei-yi-shu-jiao/` |
 | 42 | 朗吉努斯《论崇高》 | 已蒸馏 8 张 | `books/p042-lun-chong-gao/` |
 | 43 | 朱光潜《文艺心理学》 | 已蒸馏 9 张 | `books/p043-wen-yi-xin-li-xue/` |
-| 44 | 朱光潜《谈美》 | 待蒸馏 | `books/p044-tan-mei/` |
+| 44 | 朱光潜《谈美》 | 已蒸馏 8 张 | `books/p044-tan-mei/` |
 | 45 | 朱莉娅·克里斯蒂娃《恐怖的力量：论卑贱》 | 待蒸馏 | `books/p045-kong-bu-de-li-liang-lun-bei/` |
 | 46 | 李泽厚《美的历程》 | 待蒸馏 | `books/p046-mei-de-li-cheng/` |
 | 47 | 杜卫《美育论》 | 待蒸馏 | `books/p047-mei-yu-lun/` |
