@@ -1,5 +1,5 @@
 ---
-name: cangjie-pH-calibration
+name: cangjie-ph-calibration
 description: |
   当评价「创新」时使用：校准核——两问：这对当事人是首次吗（P）、对人类既有成果是首次吗（H）；并注意 H 是 P 的子集、以及「再发明」现象（历史上被重复发明）；判据是「两问各一答＋一次查重」。不适用于内部激励场景（只鼓励不评级），那里 P 已足够。英文触发：P-creativity versus H-creativity.
 source_book: 玛格丽特·博登《创造性心灵》

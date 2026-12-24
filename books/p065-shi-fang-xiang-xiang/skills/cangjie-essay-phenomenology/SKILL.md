@@ -5,7 +5,7 @@ description: |
 source_book: 玛克辛·格林《释放想象》
 source_chapter: 0.3 学科定位（方法论）
 tags: [maxine-greene, writing, method, phenomenology, cangjie]
-related_skills: [cangjie-encounter-not-transmission, cangjie-imagination-audit]
+related_skills: [cangjie-encounter-not-transmission]
 ---
 
 # 随笔体＋现象学描述：怎么写这种思想

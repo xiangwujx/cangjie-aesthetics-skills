@@ -5,7 +5,7 @@ description: |
 source_book: 贝奈戴托·克罗齐《美学》
 source_chapter: 第3节 批判（F1）
 tags: [croce, critique, audit, cangjie]
-related_skills: [cangjie-successful-expression, cangjie-critique-redline]
+related_skills: [cangjie-successful-expression]
 ---
 
 # 不可证伪：当公理把反例都吃掉

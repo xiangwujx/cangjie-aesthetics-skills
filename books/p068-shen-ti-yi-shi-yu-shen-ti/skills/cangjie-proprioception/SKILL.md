@@ -5,7 +5,7 @@ description: |
 source_book: 理查德·舒斯特曼《身体意识与身体美学》
 source_chapter: 第2节 立论其三；第3节 F3
 tags: [shusterman, body, awareness, method, cangjie]
-related_skills: [cangjie-consciousness-before-command, cangjie-mindfulness-practice]
+related_skills: [cangjie-consciousness-before-command]
 ---
 
 # 本体感觉：身体是意识的背景

@@ -5,7 +5,7 @@ description: |
 source_book: 玛克辛·格林《释放想象》
 source_chapter: 0.1 关于作者
 tags: [maxine-greene, becoming, method, education, cangjie]
-related_skills: [cangjie-wide-awakeness, cangjie-imagination-audit]
+related_skills: [cangjie-wide-awakeness]
 ---
 
 # 「我是——尚未」：把自己留在未完成态

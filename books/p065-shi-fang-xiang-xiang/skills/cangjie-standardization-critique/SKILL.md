@@ -5,7 +5,7 @@ description: |
 source_book: 玛克辛·格林《释放想象》
 source_chapter: 0.2 写作背景；1.1 定调
 tags: [maxine-greene, critique, education, policy, cangjie]
-related_skills: [cangjie-guard-wonder, cangjie-imagination-audit]
+related_skills: [cangjie-guard-wonder]
 ---
 
 # 标准化批判：可量化不等于教育

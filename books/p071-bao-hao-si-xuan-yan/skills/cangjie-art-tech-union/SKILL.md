@@ -5,7 +5,7 @@ description: |
 source_book: 瓦尔特·格罗皮乌斯《包豪斯宣言》
 source_chapter: 一、核心立论；四（一）艺术与技术部分
 tags: [gropius, bauhaus, technology, method, cangjie]
-related_skills: [cangjie-zeitgeist-form, cangjie-integration-paradigm]
+related_skills: [cangjie-zeitgeist-form]
 ---
 
 # 艺术与技术：新的统一

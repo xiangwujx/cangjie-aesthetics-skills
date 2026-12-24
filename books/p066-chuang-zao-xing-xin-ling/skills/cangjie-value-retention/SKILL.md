@@ -5,7 +5,7 @@ description: |
 source_book: 玛格丽特·博登《创造性心灵》
 source_chapter: 第2节 立论其七；第3节 F7
 tags: [boden, value, criterion, ai, cangjie]
-related_skills: [cangjie-generative-ai-locate, cangjie-pH-calibration]
+related_skills: [cangjie-generative-ai-locate, cangjie-ph-calibration]
 ---
 
 # 价值保留：生成不等于创造
@@ -53,7 +53,7 @@ related_skills: [cangjie-generative-ai-locate, cangjie-pH-calibration]
 ## 相关 Skills
 
 - `cangjie-generative-ai-locate`
-- `cangjie-pH-calibration`
+- `cangjie-ph-calibration`
 
 ## 审计信息
 

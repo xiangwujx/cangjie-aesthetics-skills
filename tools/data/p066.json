@@ -55,7 +55,7 @@
    "discipline": ["R 段已标转述与待核。", "须显隐两列。", "须做移动判定。"]
   },
   {
-   "name": "cangjie-pH-calibration",
+   "name": "cangjie-ph-calibration",
    "title": "P/H 校准：对个人新，还是对历史新",
    "one_line": "孩子的涂鸦对他自己是新的，开普勒的轨道对人类是新的。",
    "desc": "当评价「创新」时使用：校准核——两问：这对当事人是首次吗（P）、对人类既有成果是首次吗（H）；并注意 H 是 P 的子集、以及「再发明」现象（历史上被重复发明）；判据是「两问各一答＋一次查重」。不适用于内部激励场景（只鼓励不评级），那里 P 已足够。英文触发：P-creativity versus H-creativity.",
@@ -181,7 +181,7 @@
    "desc": "当产出量远超筛选能力时使用：筛选核——三步：定「有趣/有价值」的可操作判据（三条以内）、用它筛掉一批、记录被筛掉的理由以校准判据；判据是「三条判据＋一次筛选记录」。不适用于判据尚不可知的探索期，那里先广采后议。英文触发：generation is not creation.",
    "chapter": "第2节 立论其七；第3节 F7",
    "tags": ["boden", "value", "criterion", "ai", "cangjie"],
-   "related": ["cangjie-generative-ai-locate", "cangjie-pH-calibration"],
+   "related": ["cangjie-generative-ai-locate", "cangjie-ph-calibration"],
    "r": "解析稿据核心立论指出：机制不取消价值——有趣性与惊奇感仍需判断（程序生成的不都是创造）【转述·推断：价值章，章节归属待核】（第2节〔锚点〕）。",
    "i": "生成能力越强，筛选能力越值钱。",
    "a1": "解析稿把「有趣性」标准未立列为最脆弱一环之一（第3节〔锚点〕）。",

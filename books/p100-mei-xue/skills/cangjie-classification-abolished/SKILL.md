@@ -5,7 +5,7 @@ description: |
 source_book: 贝奈戴托·克罗齐《美学》
 source_chapter: 第3节 F6；第2节 立论九
 tags: [croce, concept, critique, cangjie]
-related_skills: [cangjie-aesthetics-as-linguistics, cangjie-critique-redline]
+related_skills: [cangjie-aesthetics-as-linguistics]
 ---
 
 # 艺术分类取消：一切艺术本质上都是诗

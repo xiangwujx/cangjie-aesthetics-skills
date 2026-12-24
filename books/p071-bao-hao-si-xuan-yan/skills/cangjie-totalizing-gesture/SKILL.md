@@ -5,7 +5,7 @@ description: |
 source_book: 瓦尔特·格罗皮乌斯《包豪斯宣言》
 source_chapter: 一、底层总纲
 tags: [gropius, bauhaus, manifesto, method, cangjie]
-related_skills: [cangjie-art-craft-equal, cangjie-integration-paradigm]
+related_skills: [cangjie-art-craft-equal]
 ---
 
 # 总体性宣言：一切艺术归于建筑

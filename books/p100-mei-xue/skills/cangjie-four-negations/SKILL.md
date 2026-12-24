@@ -5,7 +5,7 @@ description: |
 source_book: 贝奈戴托·克罗齐《美学》
 source_chapter: 第2节 立论三至六；第3节 F3
 tags: [croce, tool, critique, cangjie]
-related_skills: [cangjie-intuition-as-expression, cangjie-critique-redline]
+related_skills: [cangjie-intuition-as-expression]
 ---
 
 # 四道红线：物理、功利、道德、逻辑都别越界
