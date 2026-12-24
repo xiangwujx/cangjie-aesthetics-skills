@@ -21,7 +21,7 @@
 | 13 | 勒·柯布西耶《走向新建筑》 | 已蒸馏 8 张 | `books/p013-zou-xiang-xin-jian-zhu/` |
 | 14 | 卡尔·罗森克兰兹《丑的美学》 | 已蒸馏 8 张 | `books/p014-chou-de-mei-xue/` |
 | 15 | 古斯塔夫·西奥多·费希纳《美学导论》 | 已蒸馏 8 张 | `books/p015-mei-xue-dao-lun/` |
-| 16 | 叶朗《美在意象》 | 待蒸馏 | `books/p016-mei-zai-yi-xiang/` |
+| 16 | 叶朗《美在意象》 | 已蒸馏 8 张 | `books/p016-mei-zai-yi-xiang/` |
 | 17 | 叶朗《美学原理》 | 待蒸馏 | `books/p017-mei-xue-yuan-li/` |
 | 18 | 哈尔·福斯特《现代主义的回归》 | 待蒸馏 | `books/p018-xian-dai-zhu-yi-de-hui-gui/` |
 | 19 | 哈罗德·布鲁姆《西方正典》 | 待蒸馏 | `books/p019-xi-fang-zheng-dian/` |
