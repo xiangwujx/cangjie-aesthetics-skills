@@ -60,7 +60,7 @@
 | 52 | 梁思成《中国建筑史》 | 已蒸馏 9 张 | `books/p052-zhong-guo-jian-zhu-shi/` |
 | 53 | 欧文·潘诺夫斯基《图像学研究》 | 已蒸馏 7 张 | `books/p053-tu-xiang-xue-yan-jiu/` |
 | 54 | 汉斯·贝尔廷《图像史》 | 已蒸馏 8 张 | `books/p054-tu-xiang-shi/` |
-| 55 | 沃尔夫冈·韦尔施《超越美学的美学》 | 待蒸馏 | `books/p055-chao-yue-mei-xue-de-mei-xue/` |
+| 55 | 沃尔夫冈·韦尔施《超越美学的美学》 | 已蒸馏 9 张 | `books/p055-chao-yue-mei-xue-de-mei-xue/` |
 | 56 | 沙夫茨伯里《论人、风俗、舆论和时代的特征》 | 待蒸馏 | `books/p056-lun-ren-feng-su-yu-lun-he/` |
 | 57 | 温尼弗雷德·伯比奇《艺术的终结》 | 待蒸馏 | `books/p057-yi-shu-de-zhong-jie/` |
 | 58 | 滕固《中国美术小史》 | 待蒸馏 | `books/p058-zhong-guo-mei-shu-xiao-shi/` |
