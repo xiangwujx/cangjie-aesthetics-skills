@@ -18,7 +18,7 @@
 | 10 | 凯茜·马尔奇奥迪《艺术治疗》 | 待蒸馏 | `books/p010-yi-shu-zhi-liao/` |
 | 11 | 列夫·尼古拉耶维奇·托尔斯泰《艺术论》 | 待蒸馏 | `books/p011-yi-shu-lun/` |
 | 12 | 刘勰《文心雕龙》 | 已蒸馏 8 张 | `books/p012-wen-xin-diao-long/` |
-| 13 | 勒·柯布西耶《走向新建筑》 | 待蒸馏 | `books/p013-zou-xiang-xin-jian-zhu/` |
+| 13 | 勒·柯布西耶《走向新建筑》 | 已蒸馏 8 张 | `books/p013-zou-xiang-xin-jian-zhu/` |
 | 14 | 卡尔·罗森克兰兹《丑的美学》 | 待蒸馏 | `books/p014-chou-de-mei-xue/` |
 | 15 | 古斯塔夫·西奥多·费希纳《美学导论》 | 待蒸馏 | `books/p015-mei-xue-dao-lun/` |
 | 16 | 叶朗《美在意象》 | 待蒸馏 | `books/p016-mei-zai-yi-xiang/` |
