@@ -69,7 +69,7 @@
 | 61 | 特奥多尔·维森格伦德·阿多诺《美学理论》 | 已蒸馏 10 张 | `books/p061-mei-xue-li-lun/` |
 | 62 | 王受之《世界设计史》 | 已蒸馏 9 张 | `books/p062-shi-jie-she-ji-shi/` |
 | 63 | 王国维《人间词话》 | 已蒸馏 10 张 | `books/p063-ren-jian-ci-hua/` |
-| 64 | 王维《山水论》 | 待蒸馏 | `books/p064-shan-shui-lun/` |
+| 64 | 王维《山水论》 | 已蒸馏 10 张 | `books/p064-shan-shui-lun/` |
 | 65 | 玛克辛·格林《释放想象》 | 待蒸馏 | `books/p065-shi-fang-xiang-xiang/` |
 | 66 | 玛格丽特·博登《创造性心灵》 | 待蒸馏 | `books/p066-chuang-zao-xing-xin-ling/` |
 | 67 | 理查德·舒斯特曼《实用主义美学》 | 待蒸馏 | `books/p067-shi-yong-zhu-yi-mei-xue/` |
