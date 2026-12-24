@@ -87,7 +87,7 @@
 | 79 | 约翰·克里斯托弗·弗里德里希·席勒《美育书简》 | 待蒸馏 | `books/p079-mei-yu-shu-jian/` |
 | 80 | 约翰·彼得·爱克曼《歌德谈话录》 | 已蒸馏 9 张 | `books/p080-ge-de-tan-hua-lu/` |
 | 81 | 约翰·拉斯金《建筑的七盏灯》 | 已蒸馏 10 张 | `books/p081-jian-zhu-de-qi-zhan-deng/` |
-| 82 | 约翰·杜威《艺术即经验》 | 待蒸馏 | `books/p082-yi-shu-ji-jing-yan/` |
+| 82 | 约翰·杜威《艺术即经验》 | 已蒸馏 9 张 | `books/p082-yi-shu-ji-jing-yan/` |
 | 83 | 纳尔逊·古德曼《艺术的语言》 | 待蒸馏 | `books/p083-yi-shu-de-yu-yan/` |
 | 84 | 维克多·什克洛夫斯基《作为手法的艺术》 | 待蒸馏 | `books/p084-zuo-wei-shou-fa-de-yi-shu/` |
 | 85 | 维克多·帕帕奈克《为真实世界设计》 | 待蒸馏 | `books/p085-wei-zhen-shi-shi-jie-she-ji/` |
