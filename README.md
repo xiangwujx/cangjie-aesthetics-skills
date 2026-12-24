@@ -116,7 +116,7 @@
 | 108 | 钱钟书《管锥编》 | 已蒸馏 10 张 | `books/p108-guan-zhui-bian/` |
 | 109 | 阿瑟·C.丹托《平常物的转化》 | 已蒸馏 10 张 | `books/p109-ping-chang-wu-de-zhuan-hua/` |
 | 110 | 阿瑟·丹托《艺术界》 | 已蒸馏 10 张 | `books/p110-yi-shu-jie/` |
-| 111 | 阿莱西·艾尔雅维茨《图像时代》 | 待蒸馏 | `books/p111-tu-xiang-shi-dai/` |
+| 111 | 阿莱西·艾尔雅维茨《图像时代》 | 已蒸馏 10 张 | `books/p111-tu-xiang-shi-dai/` |
 | 112 | 阿诺德·伯林特《审美体验的现象学》 | 待蒸馏 | `books/p112-shen-mei-ti-yan-de-xian/` |
 | 113 | 阿诺德·贝林特《环境美学》 | 待蒸馏 | `books/p113-huan-jing-mei-xue/` |
 | 114 | 阿诺德·贝林特《艺术与介入》 | 待蒸馏 | `books/p114-yi-shu-yu-jie-ru/` |
