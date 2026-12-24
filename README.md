@@ -101,7 +101,7 @@
 | 93 | 苏珊·朗格《情感与形式》 | 已蒸馏 10 张 | `books/p093-qing-gan-yu-xing-shi/` |
 | 94 | 苏珊·桑塔格《反对阐释》 | 已蒸馏 11 张 | `books/p094-fan-dui-chan-shi/` |
 | 95 | 苏珊·马格萨门等《艺术改造大脑》 | 已蒸馏 10 张 | `books/p095-yi-shu-gai-zao-da-nao/` |
-| 96 | 莫里斯·梅洛-庞蒂《眼与心》 | 待蒸馏 | `books/p096-yan-yu-xin/` |
+| 96 | 莫里斯·梅洛-庞蒂《眼与心》 | 已蒸馏 10 张 | `books/p096-yan-yu-xin/` |
 | 97 | 蔡元培《以美育代宗教说》 | 待蒸馏 | `books/p097-yi-mei-yu-dai-zong-jiao-shuo/` |
 | 98 | 西周《美妙学説》 | 待蒸馏 | `books/p098-mei-miao-xue-shuo/` |
 | 99 | 谷崎润一郎《阴翳礼赞》 | 待蒸馏 | `books/p099-yin-yi-li-zan/` |
