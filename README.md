@@ -105,7 +105,7 @@
 | 97 | 蔡元培《以美育代宗教说》 | 已蒸馏 10 张 | `books/p097-yi-mei-yu-dai-zong-jiao-shuo/` |
 | 98 | 西周《美妙学説》 | 已蒸馏 10 张 | `books/p098-mei-miao-xue-shuo/` |
 | 99 | 谷崎润一郎《阴翳礼赞》 | 已蒸馏 10 张 | `books/p099-yin-yi-li-zan/` |
-| 100 | 贝奈戴托·克罗齐《美学》 | 待蒸馏 | `books/p100-mei-xue/` |
+| 100 | 贝奈戴托·克罗齐《美学》 | 已蒸馏 10 张 | `books/p100-mei-xue/` |
 | 101 | 贝奈戴托·克罗齐《美学原理》 | 待蒸馏 | `books/p101-mei-xue-yuan-li/` |
 | 102 | 赫伯特·里德《通过艺术的教育》 | 待蒸馏 | `books/p102-tong-guo-yi-shu-de-jiao-yu/` |
 | 103 | 赫伯特·马尔库塞《审美之维》 | 待蒸馏 | `books/p103-shen-mei-zhi-wei/` |
