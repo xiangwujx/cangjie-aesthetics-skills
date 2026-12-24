@@ -11,7 +11,7 @@
 | 3 | 乔治·桑塔耶纳《美感》 | 已蒸馏 8 张 | `books/p003-mei-gan/` |
 | 4 | 乔治·迪基《艺术与审美》 | 待蒸馏 | `books/p004-yi-shu-yu-shen-mei/` |
 | 5 | 亚里士多德《诗学》 | 已蒸馏 8 张 | `books/p005-shi-xue/` |
-| 6 | 伊曼努尔·康德《判断力批判》 | 待蒸馏 | `books/p006-pan-duan-li-pi-pan/` |
+| 6 | 伊曼努尔·康德《判断力批判》 | 已蒸馏 9 张 | `books/p006-pan-duan-li-pi-pan/` |
 | 7 | 克莱夫·贝尔《艺术》 | 待蒸馏 | `books/p007-yi-shu/` |
 | 8 | 克莱门特·格林伯格《现代主义绘画》 | 待蒸馏 | `books/p008-xian-dai-zhu-yi-hui-hua/` |
 | 9 | 冈仓天心《茶之书》 | 待蒸馏 | `books/p009-cha-zhi-shu/` |
