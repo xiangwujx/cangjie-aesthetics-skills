@@ -103,7 +103,7 @@
 | 95 | 苏珊·马格萨门等《艺术改造大脑》 | 已蒸馏 10 张 | `books/p095-yi-shu-gai-zao-da-nao/` |
 | 96 | 莫里斯·梅洛-庞蒂《眼与心》 | 已蒸馏 10 张 | `books/p096-yan-yu-xin/` |
 | 97 | 蔡元培《以美育代宗教说》 | 已蒸馏 10 张 | `books/p097-yi-mei-yu-dai-zong-jiao-shuo/` |
-| 98 | 西周《美妙学説》 | 待蒸馏 | `books/p098-mei-miao-xue-shuo/` |
+| 98 | 西周《美妙学説》 | 已蒸馏 10 张 | `books/p098-mei-miao-xue-shuo/` |
 | 99 | 谷崎润一郎《阴翳礼赞》 | 待蒸馏 | `books/p099-yin-yi-li-zan/` |
 | 100 | 贝奈戴托·克罗齐《美学》 | 待蒸馏 | `books/p100-mei-xue/` |
 | 101 | 贝奈戴托·克罗齐《美学原理》 | 待蒸馏 | `books/p101-mei-xue-yuan-li/` |
