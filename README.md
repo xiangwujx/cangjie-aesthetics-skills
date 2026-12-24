@@ -106,8 +106,8 @@
 | 98 | 西周《美妙学説》 | 已蒸馏 10 张 | `books/p098-mei-miao-xue-shuo/` |
 | 99 | 谷崎润一郎《阴翳礼赞》 | 已蒸馏 10 张 | `books/p099-yin-yi-li-zan/` |
 | 100 | 贝奈戴托·克罗齐《美学》 | 已蒸馏 10 张 | `books/p100-mei-xue/` |
-| 101 | 贝奈戴托·克罗齐《美学原理》 | 待蒸馏 | `books/p101-mei-xue-yuan-li/` |
-| 102 | 赫伯特·里德《通过艺术的教育》 | 待蒸馏 | `books/p102-tong-guo-yi-shu-de-jiao-yu/` |
+| 101 | 贝奈戴托·克罗齐《美学原理》 | 已蒸馏 10 张 | `books/p101-mei-xue-yuan-li/` |
+| 102 | 赫伯特·里德《通过艺术的教育》 | 已蒸馏 10 张 | `books/p102-tong-guo-yi-shu-de-jiao-yu/` |
 | 103 | 赫伯特·马尔库塞《审美之维》 | 待蒸馏 | `books/p103-shen-mei-zhi-wei/` |
 | 104 | 迈克尔·J·帕森斯等《美学与艺术教育》 | 待蒸馏 | `books/p104-mei-xue-yu-yi-shu-jiao-yu/` |
 | 105 | 迈克尔·帕森斯《我们如何理解艺术》 | 待蒸馏 | `books/p105-wo-men-ru-he-li-jie-yi-shu/` |
