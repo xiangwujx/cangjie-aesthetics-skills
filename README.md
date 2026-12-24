@@ -57,7 +57,7 @@
 | 49 | 柳宗悦《工艺之道》 | 已蒸馏 9 张 | `books/p049-gong-yi-zhi-dao/` |
 | 50 | 格兰姆·查默斯《活的艺术，活的文化》 | 已蒸馏 9 张 | `books/p050-huo-de-yi-shu-huo-de-wen-hua/` |
 | 51 | 格奥尔格·黑格尔《美学》 | 已蒸馏 9 张 | `books/p051-mei-xue/` |
-| 52 | 梁思成《中国建筑史》 | 待蒸馏 | `books/p052-zhong-guo-jian-zhu-shi/` |
+| 52 | 梁思成《中国建筑史》 | 已蒸馏 9 张 | `books/p052-zhong-guo-jian-zhu-shi/` |
 | 53 | 欧文·潘诺夫斯基《图像学研究》 | 待蒸馏 | `books/p053-tu-xiang-xue-yan-jiu/` |
 | 54 | 汉斯·贝尔廷《图像史》 | 待蒸馏 | `books/p054-tu-xiang-shi/` |
 | 55 | 沃尔夫冈·韦尔施《超越美学的美学》 | 待蒸馏 | `books/p055-chao-yue-mei-xue-de-mei-xue/` |
