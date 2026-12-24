@@ -90,7 +90,7 @@
 | 82 | 约翰·杜威《艺术即经验》 | 已蒸馏 9 张 | `books/p082-yi-shu-ji-jing-yan/` |
 | 83 | 纳尔逊·古德曼《艺术的语言》 | 已蒸馏 10 张 | `books/p083-yi-shu-de-yu-yan/` |
 | 84 | 维克多·什克洛夫斯基《作为手法的艺术》 | 已蒸馏 9 张 | `books/p084-zuo-wei-shou-fa-de-yi-shu/` |
-| 85 | 维克多·帕帕奈克《为真实世界设计》 | 待蒸馏 | `books/p085-wei-zhen-shi-shi-jie-she-ji/` |
+| 85 | 维克多·帕帕奈克《为真实世界设计》 | 已蒸馏 10 张 | `books/p085-wei-zhen-shi-shi-jie-she-ji/` |
 | 86 | 维克多·马格林《世界设计史》 | 待蒸馏 | `books/p086-shi-jie-she-ji-shi/` |
 | 87 | 罗伯特·文丘里《建筑的复杂性与矛盾性》 | 待蒸馏 | `books/p087-jian-zhu-de-fu-za-xing-yu/` |
 | 88 | 罗兰·巴特《符号学美学》 | 待蒸馏 | `books/p088-fu-hao-xue-mei-xue/` |
