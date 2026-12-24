@@ -124,7 +124,7 @@
 | 116 | 阿道尔夫·丹纳《艺术哲学》 | 已蒸馏 10 张 | `books/p116-yi-shu-zhe-xue/` |
 | 117 | 雅克·朗西埃《审美无意识》 | 已蒸馏 10 张 | `books/p117-shen-mei-wu-yi-shi/` |
 | 118 | 马丁·海德格尔《艺术作品的本源》 | 已蒸馏 10 张 | `books/p118-yi-shu-zuo-pin-de-ben-yuan/` |
-| 119 | 马尔库斯·维特鲁威·波利奥《建筑十书》 | 待蒸馏 | `books/p119-jian-zhu-shi-shu/` |
+| 119 | 马尔库斯·维特鲁威·波利奥《建筑十书》 | 已蒸馏 10 张 | `books/p119-jian-zhu-shi-shu/` |
 | 120 | 鲁道夫·阿恩海姆《艺术视知觉》 | 待蒸馏 | `books/p120-yi-shu-shi-zhi-jue/` |
 | 121 | 鲍姆嘉登《美学》 | 待蒸馏 | `books/p121-mei-xue/` |
 
