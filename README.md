@@ -111,7 +111,7 @@
 | 103 | 赫伯特·马尔库塞《审美之维》 | 已蒸馏 10 张 | `books/p103-shen-mei-zhi-wei/` |
 | 104 | 迈克尔·J·帕森斯等《美学与艺术教育》 | 已蒸馏 10 张 | `books/p104-mei-xue-yu-yi-shu-jiao-yu/` |
 | 105 | 迈克尔·帕森斯《我们如何理解艺术》 | 已蒸馏 10 张 | `books/p105-wo-men-ru-he-li-jie-yi-shu/` |
-| 106 | 道格拉斯·戴维斯《艺术与未来》 | 待蒸馏 | `books/p106-yi-shu-yu-wei-lai/` |
+| 106 | 道格拉斯·戴维斯《艺术与未来》 | 已蒸馏 10 张 | `books/p106-yi-shu-yu-wei-lai/` |
 | 107 | 郭熙《林泉高致》 | 待蒸馏 | `books/p107-lin-quan-gao-zhi/` |
 | 108 | 钱钟书《管锥编》 | 待蒸馏 | `books/p108-guan-zhui-bian/` |
 | 109 | 阿瑟·C.丹托《平常物的转化》 | 待蒸馏 | `books/p109-ping-chang-wu-de-zhuan-hua/` |
