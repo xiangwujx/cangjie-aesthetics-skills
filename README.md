@@ -51,7 +51,7 @@
 | 43 | 朱光潜《文艺心理学》 | 已蒸馏 9 张 | `books/p043-wen-yi-xin-li-xue/` |
 | 44 | 朱光潜《谈美》 | 已蒸馏 8 张 | `books/p044-tan-mei/` |
 | 45 | 朱莉娅·克里斯蒂娃《恐怖的力量：论卑贱》 | 已蒸馏 9 张 | `books/p045-kong-bu-de-li-liang-lun-bei/` |
-| 46 | 李泽厚《美的历程》 | 待蒸馏 | `books/p046-mei-de-li-cheng/` |
+| 46 | 李泽厚《美的历程》 | 已蒸馏 9 张 | `books/p046-mei-de-li-cheng/` |
 | 47 | 杜卫《美育论》 | 待蒸馏 | `books/p047-mei-yu-lun/` |
 | 48 | 柏拉图《大希庇阿斯篇》 | 待蒸馏 | `books/p048-da-xi-bi-a-si-pian/` |
 | 49 | 柳宗悦《工艺之道》 | 待蒸馏 | `books/p049-gong-yi-zhi-dao/` |
