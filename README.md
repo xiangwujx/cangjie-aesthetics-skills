@@ -55,7 +55,7 @@
 | 47 | 杜卫《美育论》 | 已蒸馏 8 张 | `books/p047-mei-yu-lun/` |
 | 48 | 柏拉图《大希庇阿斯篇》 | 已蒸馏 9 张 | `books/p048-da-xi-bi-a-si-pian/` |
 | 49 | 柳宗悦《工艺之道》 | 已蒸馏 9 张 | `books/p049-gong-yi-zhi-dao/` |
-| 50 | 格兰姆·查默斯《活的艺术，活的文化》 | 待蒸馏 | `books/p050-huo-de-yi-shu-huo-de-wen-hua/` |
+| 50 | 格兰姆·查默斯《活的艺术，活的文化》 | 已蒸馏 9 张 | `books/p050-huo-de-yi-shu-huo-de-wen-hua/` |
 | 51 | 格奥尔格·黑格尔《美学》 | 待蒸馏 | `books/p051-mei-xue/` |
 | 52 | 梁思成《中国建筑史》 | 待蒸馏 | `books/p052-zhong-guo-jian-zhu-shi/` |
 | 53 | 欧文·潘诺夫斯基《图像学研究》 | 待蒸馏 | `books/p053-tu-xiang-xue-yan-jiu/` |
