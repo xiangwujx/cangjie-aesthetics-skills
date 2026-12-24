@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | 世阿弥《风姿花传》 | 待蒸馏 | `books/p001-feng-zi-hua-chuan/` |
 | 2 | 乔治·巴塔耶《情色论》 | 已蒸馏 8 张 | `books/p002-qing-se-lun/` |
-| 3 | 乔治·桑塔耶纳《美感》 | 待蒸馏 | `books/p003-mei-gan/` |
+| 3 | 乔治·桑塔耶纳《美感》 | 已蒸馏 8 张 | `books/p003-mei-gan/` |
 | 4 | 乔治·迪基《艺术与审美》 | 待蒸馏 | `books/p004-yi-shu-yu-shen-mei/` |
 | 5 | 亚里士多德《诗学》 | 待蒸馏 | `books/p005-shi-xue/` |
 | 6 | 伊曼努尔·康德《判断力批判》 | 待蒸馏 | `books/p006-pan-duan-li-pi-pan/` |
