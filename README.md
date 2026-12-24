@@ -43,7 +43,7 @@
 | 35 | 弗里德里希·威廉·约瑟夫·谢林《艺术哲学》 | 已蒸馏 8 张 | `books/p035-yi-shu-zhe-xue/` |
 | 36 | 徐复观《中国艺术精神》 | 已蒸馏 8 张 | `books/p036-zhong-guo-yi-shu-jing-shen/` |
 | 37 | 德尼·狄德罗《论美》 | 已蒸馏 8 张 | `books/p037-lun-mei/` |
-| 38 | 恩斯特·贡布里希《艺术的故事》 | 待蒸馏 | `books/p038-yi-shu-de-gu-shi/` |
+| 38 | 恩斯特·贡布里希《艺术的故事》 | 已蒸馏 8 张 | `books/p038-yi-shu-de-gu-shi/` |
 | 39 | 戈特霍尔德·埃夫莱姆·莱辛《拉奥孔》 | 待蒸馏 | `books/p039-la-ao-kong/` |
 | 40 | 托尼·本尼特《文学之外》 | 待蒸馏 | `books/p040-wen-xue-zhi-wai/` |
 | 41 | 拉尔夫·史密斯等《学科本位艺术教育》 | 待蒸馏 | `books/p041-xue-ke-ben-wei-yi-shu-jiao/` |
